@@ -1,0 +1,81 @@
+# Unity generated files
+/UnityProject/[Ll]ibrary/
+/UnityProject/[Tt]emp/
+/UnityProject/[Oo]bj/
+/UnityProject/[Bb]uild/
+/UnityProject/[Bb]uilds/
+/UnityProject/[Ll]ogs/
+/UnityProject/[Uu]ser[Ss]ettings/
+/UnityProject/[Mm]emoryCaptures/
+/UnityProject/[Rr]ecordings/
+
+# Unity local and crash data
+/UnityProject/*.csproj
+/UnityProject/*.sln
+/UnityProject/*.suo
+/UnityProject/*.user
+/UnityProject/*.userprefs
+/UnityProject/*.pidb
+/UnityProject/*.booproj
+/UnityProject/*.svd
+/UnityProject/*.pdb
+/UnityProject/*.mdb
+/UnityProject/*.opendb
+/UnityProject/*.VC.db
+/UnityProject/[Ss]ysinfo.txt
+/UnityProject/Assets/StreamingAssets/aa/
+/UnityProject/[Aa]ssets/AddressableAssetsData/*/*.bin*
+/UnityProject/[Aa]ssets/StreamingAssets/BuildReport/
+/UnityProject/[Aa]ssets/Plugins/Android/**/.*.*_libs/
+/UnityProject/*.pidb.meta
+/UnityProject/*.pdb.meta
+/UnityProject/*.mdb.meta
+/UnityProject/mono_crash.*
+/UnityProject/.utmp/
+/UnityProject/ExportedObj/
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+
+
+# IDE and editor files
+.vs/
+.idea/
+.vscode/
+*.unityproj
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.pidb
+*.booproj
+*.pdb
+*.mdb
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python cache and virtual environments
+# Archivos que faltan de la plantilla oficial de Unity
+/UnityProject/*.pidb.meta
+/UnityProject/*.pdb.meta
+/UnityProject/*.mdb.meta
+/UnityProject/mono_crash.*
+/UnityProject/.utmp/
+/UnityProject/ExportedObj/
+*.apk
+*.aab
+*.unitypackage
+
+# Archivo que genera api.py en cada corrida
+output.txt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
